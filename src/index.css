@@ -1,0 +1,61 @@
+@import "tailwindcss";
+:root {
+    --head-text: #34354b;
+    --sub-text: #696971;
+    --bg:#f5f7f9;
+    --bg-card:#ffffff:
+    --placeholder:#67686e;
+    --icon-hover:#4c4d56;
+    --icon:#9995a1;
+    --dollar-green:#27916b;
+    --dollar-red:#e81620;
+    --green-bg:#dbfce7;
+    --green-text:#3b9874;
+    --blue-text:#2a51ce;
+    --blue-bg:#dbeafe;
+    --red-text:#ab2238;
+    --red-bg:#ffe2e2;
+    --lkhat:#2564e6;
+    
+}
+:root {
+  /* ---------- Neutrals / Backgrounds ---------- */
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8fafc;
+  --color-bg-tertiary: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-dark: #cbd5e1;
+
+  /* ---------- Text ---------- */
+  --color-text: #0f172a;         /* main dark text */
+  --color-text-medium: #475569;  /* IDs, labels */
+  --color-text-light: #64748b;   /* light muted text */
+
+  /* ---------- Accents ---------- */
+  --color-primary: #3b82f6;      /* blue (graphs, icons) */
+  --color-primary-light: #93c5fd;
+
+  /* ---------- Status Colors ---------- */
+  --color-success: #22c55e;      /* green    (+12.5%, completed) */
+  --color-warning: #facc15;      /* yellow   (pending-ish) */
+  --color-info: #3b82f6;         /* blue tags */
+  --color-error: #ef4444;        /* red      (cancelled, declines) */
+
+  /* ---------- Chart / UI Gray Shades ---------- */
+  --color-chart-line: #94a3b8;
+  --color-chart-fill: #cbd5e1;
+}
+
+body {
+  font-family: "Funnel Display", sans-serif;
+  color: white;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+.headtext {
+  @apply mt-2 mb-2 text-xl;
+}
+
+.subtext {
+  @apply text-sm md:text-base text-pretty;
+}
